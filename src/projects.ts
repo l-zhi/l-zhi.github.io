@@ -55,7 +55,11 @@ export const projects: Project[] = [
     experience: '项目已公开在 GitHub，可前往仓库查看使用说明与安装方式。',
     github: 'https://github.com/l-zhi/pith-wiki',
     video: { bvid: 'BV14WJs6aEWE', title: '硬盘里那些舍不得删的文件，被AI整理之后……', duration: '4 分 21 秒' },
-    related: [makingArticle, { title: '硬盘里那些舍不得删的文件，被AI整理之后……', href: '/2026/06/02/pith-wiki-personal-knowledge/' }],
+    related: [
+      { title: 'AI 时代最值钱的是你的上下文，但我却不敢把它交出来', href: '/2026/12/15/pith-wiki-local-context-desktop/' },
+      { title: '硬盘里那些舍不得删的文件，被AI整理之后……', href: '/2026/06/02/pith-wiki-personal-knowledge/' },
+      makingArticle,
+    ],
   },
   {
     slug: 'mcc', name: 'mcc', category: '开源学习项目',
