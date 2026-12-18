@@ -2,6 +2,16 @@ import { test, expect } from '@playwright/test';
 
 const videos = [
   {
+    article: '/2026/12/15/pith-wiki-local-context-desktop/',
+    bvid: 'BV1McUazkEvP',
+    title: 'AI时代最值钱的是你的上下文，我用LLM WIKI搭建了一套纯本地AI记忆库',
+    duration: '10:48',
+    posterWidth: 1672,
+    images: 13,
+    sections: 7,
+    bodyText: '上下文越丰富，AI 越聪明',
+  },
+  {
     article: '/2026/08/08/agile-development-with-ai/',
     bvid: 'BV1fyWJ67E3a',
     title: '以前6个人干半个月，现在1人+AI一天干完：为什么大厂研发越来越少，敏捷开发也没人提了？',

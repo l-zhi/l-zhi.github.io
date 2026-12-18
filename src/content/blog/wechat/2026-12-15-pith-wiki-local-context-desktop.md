@@ -5,6 +5,11 @@ description: "给 AI 的个人资料越全，它会越懂你；但隐私和掌�
 permalink: "2026/12/15/pith-wiki-local-context-desktop"
 tags: ["AI", "LLM Wiki", "知识管理", "Pith"]
 categories: ["荔枝AI圈"]
+video:
+  bvid: "BV1McUazkEvP"
+  title: "AI时代最值钱的是你的上下文，我用LLM WIKI搭建了一套纯本地AI记忆库"
+  duration: "10:48"
+  poster: "/img/2026/pith-wiki-local-context-desktop/bilibili-cover.jpg"
 draft: false
 ---
 
